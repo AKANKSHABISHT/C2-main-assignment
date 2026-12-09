@@ -6,3 +6,5 @@ chroma_db/
 audit.jsonl
 .pytest_cache/
 .huggingface/
+eval/answer_key_reference.txt
+docs/answer_key_DO_NOT_INDEX.pdf
