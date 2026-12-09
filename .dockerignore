@@ -1,0 +1,11 @@
+
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+chroma_db
+audit.jsonl
+test_*.py
+.pytest_cache
+eval/answer_key_reference.txt
